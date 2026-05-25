@@ -1,0 +1,9 @@
+name = "code-insights-ai-api"
+main = "src/index.ts"
+compatibility_date = "2026-05-25"
+
+[vars]
+DEFAULT_PROVIDER = "gemini"
+DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_OPENAI_MODEL = "gpt-4.1-mini"
+ALLOWED_ORIGINS = "*"

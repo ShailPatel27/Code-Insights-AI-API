@@ -1,0 +1,11 @@
+DEFAULT_PROVIDER=gemini
+DEFAULT_GEMINI_MODEL=gemini-2.5-flash
+DEFAULT_OPENAI_MODEL=gpt-4.1-mini
+ALLOWED_ORIGINS=*
+
+# Comma-separated fallback keys. Store real values as Cloudflare Worker secrets.
+GEMINI_API_KEYS=your_first_gemini_key,your_backup_gemini_key
+OPENAI_API_KEYS=your_first_openai_key,your_backup_openai_key
+
+# Optional. If set, clients must send Authorization: Bearer <token>.
+CODE_INSIGHTS_API_TOKEN=replace_with_a_random_server_token
